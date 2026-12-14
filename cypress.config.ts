@@ -6,6 +6,7 @@ export default defineConfig({
     setupNodeEvents(on, config) {
       // implement node event listeners here
     },
+    supportFile: "testing/support/e2e.ts",
     chromeWebSecurity: false,
     baseUrl: 'http://localhost:3000',
     video: false
